@@ -1,0 +1,52 @@
+# 1. 忽略权重和大型模型文件 (中间产物/结果)
+weights/
+*.pth
+*.pt
+*.onnx
+*.weights
+
+# 2. 忽略图片和视频数据
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.avi
+# 如果 asset 文件夹里全是大量的展示图片或视频，取消下面这行的注释
+# asset/ 
+
+# 3. 忽略 Python 缓存和虚拟环境 (中间产物)
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+venv/
+env/
+
+# 4. 忽略系统产生的异常文件或日志
+'=2.4.0'
+*.log
+.idea/
+.vscode/
+=2.4.0
+
+# --- 深度学习大文件与数据集 ---
+*.zip
+*.pth
+*.pt
+*.1
+*.part
+
+# --- 媒体与图片文件 ---
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+
+# --- 编译产生的二进制文件与系统缓存 ---
+*.so
+*.o
+*.pyc
+*.deb

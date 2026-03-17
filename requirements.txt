@@ -1,0 +1,10 @@
+numpy
+shapely
+matplotlib
+opencv-python
+argparse
+tqdm
+rich
+pandas
+scipy
+scikit-image
